@@ -99,10 +99,14 @@ Analyzing room occupancy trends based on room class, city, and date type (Weeken
 ```text
 
 ├── images/
-│   ├── banner.png
-│   ├── bar_chart_bookings.png
-│   ├── pie_chart_revenue.png
-│   └── data_table.png
+│   ├── Booking_platform.png
+│   ├── average_occupancy_to_room_class.png
+│   ├── average_rating_per_city.png
+│   ├── avg_occupancy_per_city.png
+│   ├── city_count.png
+│   ├── city_wise_revenue_generated.png
+│   ├── pie_char_revenuerealized_per_bookingplatform.png
+│   └── weekday_vs_weekend.png
 ├── SKYLINE HOTEL Data Analysis Project.ipynb
 └── README.md
 ```
